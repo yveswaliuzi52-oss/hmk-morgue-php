@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: hmk-morgue-php
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ENCRYPTION_KEY
+        generateValue: true

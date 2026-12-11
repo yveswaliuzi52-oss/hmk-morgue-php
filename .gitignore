@@ -1,0 +1,5 @@
+data/*.sqlite*
+data/.master.key
+data/backups/
+data/uploads/
+.env
